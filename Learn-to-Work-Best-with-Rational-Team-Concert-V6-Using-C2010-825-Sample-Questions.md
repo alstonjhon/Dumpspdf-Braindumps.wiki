@@ -2,7 +2,7 @@
 
 Are you aiming to become a solutions specialists this year? Did you know that the IBM Certification is the best solution for specialist certification? IBM Rational Team Concert V6 Certification Exam is getting popular these days. The certification is intended for specialists involved with software development by means of IBM Rational Team Concert V6 (6.0.1 or later).
 The IBM Certified Solution Specialists get a 12 months practical training to become an expert in using Rational Team Concert V6 for development, work-item administration, source-code administration, software builds, consoles, and reporting (Jazz Reporting Service included). 
-So many things to learn but if you go on wasting your time, the time will run out and IBM C2010-825 Certification Exam is a once in a year chance to become a solution expert. Grab all the things you need and start practicing today. (Dumpspdf.com) has an excellent set of Free [C2010-825 PDF Dumps](https://www.dumpspedia.com/C2010-825-dumps-questions.html) ready for you.
+So many things to learn but if you go on wasting your time, the time will run out and IBM C2010-825 Certification Exam is a once in a year chance to become a solution expert. Grab all the things you need and start practicing today. (Dumpspdf.com) has an excellent set of Free [C2010-825 PDF Dumps](https://www.dumpspdf.com/C2010-825.html) ready for you.
 
 ![C2010-825 Real Exam Dumps](https://preview.ibb.co/bwPpFK/Demo_8.jpg)
  
