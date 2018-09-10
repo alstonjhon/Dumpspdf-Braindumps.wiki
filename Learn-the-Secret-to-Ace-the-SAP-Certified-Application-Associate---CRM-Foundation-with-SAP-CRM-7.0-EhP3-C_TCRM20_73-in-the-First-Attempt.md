@@ -15,7 +15,7 @@ Below is the list of topics that are somewhat covered within this certification 
 •	SAP CRM Business Scenarios 				8-12%
 •	CRM Middleware 						8-12%
 
-                 ![C_TCRM20_73 Real Exam Dumps](https://i.imgur.com/PXqJihW.jpg)
+![C_TCRM20_73 Real Exam Dumps](https://i.imgur.com/nNIMVju.gif)
 
 ### Why Take SAP Certified Application Associate - CRM Foundation with SAP CRM 7.0 EhP3 Exam?
 
