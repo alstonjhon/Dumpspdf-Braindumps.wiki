@@ -4,7 +4,7 @@ Do you want to become an SAP Consultant? SAP Certifications are valid worldwide 
 
 Each of the Certification follows a certain technology and certain patterns of the exam. Before starting on your SAP Certified Technology Associate - SAP HANA 2.0 Certification Exam preparation it is really important to know the number of questions, the duration of exam and which areas you will be tested on. SAP Certified Technology Associate [C_HANATEC_14 Exam Dumps](https://www.dumpspdf.com/C_HANATEC_14.html) has a total of 80 questions and you need a cut score of 63% to pass. You have total 180 mins to completely solve your exam. Now we discuss some of the core topics that are included in SAP HANA 2.0 Course along with their probable percentage per chances of appearance:
 
-![C_HANATEC_14 Exam Dumps](https://preview.ibb.co/hq9nRp/Demo_14)
+![C_HANATEC_14 Real Exam Dumps](https://preview.ibb.co/cvDqWp/Demo_8.jpg)
 
 ### Topics:
 •	Monitoring and troubleshooting of SAP HANA	8% - 12%
